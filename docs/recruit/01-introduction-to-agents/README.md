@@ -2,7 +2,7 @@
 
 ## 🕵️‍♂️ CODENAME: `OPERATION AI AGENT DECODE`
 
-> **⏱️ Operation Time Window:** `~30 minutes – intel only, no fieldwork required`  
+> **⏱️ Operation Time Windows:** `~30 minutes – intel only, no fieldwork required`  
 
 ## 🎯 Mission Brief
 
